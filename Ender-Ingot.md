@@ -1,0 +1,1 @@
+The ender ingot is the first ore added to the mod and can currently be used to craft ender armour
