@@ -12,5 +12,7 @@ The enchantability is 15 (diamond being 10)
 
 The toughness is 3.2 (diamond being 2.0)
 
+It can also be repaired with Ender Ingots
+
 This may seem overpowered as of it being releases, but it is not.
 
