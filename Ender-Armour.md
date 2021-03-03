@@ -6,4 +6,11 @@ Chestplate: 9
 Leggings: 8
 Boots: 4
 
+The armour can absorb 40 damage (diamond being 33)
+
+The enchantability is 15 (diamond being 10)
+
+The toughness is 3.2 (diamond being 2.0)
+
 This may seem overpowered as of it being releases, but it is not.
+
